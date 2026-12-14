@@ -17,14 +17,18 @@ subtitle:
 date_format: Jan 2006
 
 experience:
-  - title: Co-Founder & CEO
-    company: FrontMind
-    company_url: ''
-    company_logo: media/icons/service/frontmind-white-bg.png
+  - title: Lead for Industry Partnerships and Applied R&D
+    company: Intelligent Decision-Making Laboratory, CUHK-Shenzhen
+    company_url: https://cuhkidm.com/
+    company_logo: media/icons/service/idm-logo-en.svg
+    company_logo_dark: media/icons/service/idm-logo-en-light.svg
     location: China
-    date_start: '2026-01-01'
-    date_end: ''
-    description: |2-
+    status: Current
+    ventures_label: Incubated companies
+    ventures:
+      - 🟣 FrontMind
+      - 🟢 Fantelis
+      - 🔵 LinkRoad
 
   - title: Workshop Lead
     company: A.I. For Anyone

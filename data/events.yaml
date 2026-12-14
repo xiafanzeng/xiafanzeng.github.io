@@ -1,5 +1,26 @@
 # Event dates are used unless date_kind is report.
 # Source provenance is recorded in docs/events-sources.md.
+- id: hunan-entertainment-signing-2026
+  date: '2026-11-25'
+  url: https://mp.weixin.qq.com/s/v3PmM4aEhIihOeXKQRi5cw
+  image: media/events/hunan-entertainment-signing-2026.png
+  image_position: center top
+  zh:
+    title: 湖南娱乐与元序知新签约
+    description: 在香港中文大学（深圳）智能决策实验室的技术支持下，双方将共同制定生成式引擎优化（GEO）服务标准，评估 AI 回答能否准确呈现品牌信息。
+    category: 战略合作
+    image_alt: 湖南广播电视台娱乐频道与智能决策实验室签约现场，双方代表手持签约本合影。
+    source: 湖南卫视娱乐频道
+  en:
+    title: Hunan TV Entertainment Channel Partners with Fantelis
+    description: With technical support from CUHK-Shenzhen’s Intelligent Decision-Making Laboratory, the partners will develop standards for generative engine optimization (GEO) and assess how accurately AI answers describe brands.
+    category: Strategic Partnership
+    image_alt: Representatives hold signed agreements at the ceremony with Hunan TV Entertainment Channel and the Intelligent Decision-Making Laboratory.
+    source: Hunan TV Entertainment Channel
+  related_links:
+    - url: https://mp.weixin.qq.com/s/K6Q3c1dXiDKJLRNz-A4wgw
+      zh: 香港中文大学（深圳）创新创业处
+      en: CUHK-Shenzhen Innovation and Entrepreneurship Office
 - id: beichen-dialogues-incubator-2026
   date: '2026-11-23'
   date_kind: report

@@ -32,13 +32,16 @@
         <div class="card-body">
 
           {{- if .company_logo}}
-          {{/*{{- $svg_icon := resources.Get (printf "media/icons/brands/%s.svg" .company_logo) -}}*/}}
-          {{- $svg_icon := resources.Get (printf "%s" .company_logo) -}}
-          {{ if not $svg_icon }}{{ errorf "Brand logo not found at `assets/media/icons/brands/%s.svg`" .company_logo }}{{end}}
-          <div class="d-flex align-content-start">
+          {{- $logo := resources.Get .company_logo -}}
+          {{ if not $logo }}{{ errorf "Missing position logo: %s" .company_logo }}{{end}}
+          <div class="d-flex align-content-start{{ if .ventures }} service-lab{{ end }}">
             <div class="mr-2 mb-2">
               {{- with .company_url}}<a href="{{.}}" target="_blank" rel="noopener">{{end -}}
-              <img src="{{ $svg_icon.RelPermalink }}"  class="experience-icon-image"  alt="{{.company | plainify}}" loading="lazy">
+              <img src="{{ $logo.RelPermalink }}" class="experience-icon-image{{ if .company_logo_dark }} service-logo-day{{ end }}" alt="{{.company | plainify}}" loading="lazy">
+              {{ with .company_logo_dark }}
+                {{ $darkLogo := resources.Get . }}
+                <img src="{{ $darkLogo.RelPermalink }}" class="experience-icon-image service-logo-night" alt="{{ $key.company | plainify }}" loading="lazy">
+              {{ end }}
               {{- with .company_url}}</a>{{end -}}
             </div>
             <div>
@@ -49,12 +52,16 @@
                 {{- with .company_url}}<a href="{{.}}" target="_blank" rel="noopener">{{end}}{{.company | markdownify | emojify}}{{with .company_url}}</a>{{end -}}
               </div>
               <div class="text-muted exp-meta">
-                {{ (time .date_start) | time.Format ($page.Params.date_format | default "January 2006") }} –
-                {{ if .date_end}}
-                  {{ (time .date_end) | time.Format ($page.Params.date_format | default "January 2006") }}
-                {{else}}
-                  {{ i18n "present" | default "Present" }}
-                {{end}}
+                {{ if .status }}
+                  {{ .status }}
+                {{ else }}
+                  {{ (time .date_start) | time.Format ($page.Params.date_format | default "January 2006") }} –
+                  {{ if .date_end }}
+                    {{ (time .date_end) | time.Format ($page.Params.date_format | default "January 2006") }}
+                  {{ else }}
+                    {{ i18n "present" | default "Present" }}
+                  {{ end }}
+                {{ end }}
                 {{with .location}}
                   <span class="middot-divider"></span>
                   <span>{{.}}</span>
@@ -66,7 +73,14 @@
           </div>
           {{end}}
 
-          {{/* with .description }}<div class="card-text">{{ . | markdownify | emojify}}</div>{{end */}}
+          {{ with .ventures }}
+            <div class="service-ventures">
+              <span class="text-muted">{{ $key.ventures_label }}</span>
+              <ul>
+                {{ range . }}<li>{{ . }}</li>{{ end }}
+              </ul>
+            </div>
+          {{ end }}
         </div>
       </div>
     </div>

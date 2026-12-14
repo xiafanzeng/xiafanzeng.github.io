@@ -1,10 +1,15 @@
 # Events source notes
 
-The homepage currently contains nine cards covering ten displayed source links. The School of Data Science feature (supplied source 3) was removed from the homepage at the user's explicit request; its research notes and image are retained below for provenance. It uses event dates where verified; entries with `date_kind: report` use the publication date and are described as reports. English copy is an editorial translation of the verified Chinese sources and the user-supplied updates explicitly noted below. Original photos, portraits and posters are used without AI generation.
+The homepage currently contains ten cards covering twelve displayed source links. The School of Data Science feature (supplied source 3) was removed from the homepage at the user's explicit request; its research notes and image are retained below for provenance. It uses event dates where verified; entries with `date_kind: report` use the publication date and are described as reports. English copy is an editorial translation of the verified Chinese sources and the user-supplied updates explicitly noted below. Original photos, portraits and posters are used without AI generation.
 
 At the user's request, dates are displayed in a single readable line above the card title, alongside the category. The page no longer shows the small “报道日期 / Published” date-provenance label. `date_kind` remains in the data solely as a source-provenance record; this presentation change does not alter any date or the distinction between event dates and publication dates documented here.
 
 Sources 1, 3, 5, 6, 7, 8, 9 and the newly supplied CCTA workshop article were read in the user's authorized browser. Source 2 was retrieved from Xinhua's public article endpoint and its official PDF attachment. Source 4 was read from the original article HTML. Image contents were checked visually before selection. Photographic identity associations come from the source's captions or adjacent article text, not from face matching.
+
+## Hunan TV Entertainment Channel and Fantelis partnership — 2026-11-25
+
+- Data ID `hunan-entertainment-signing-2026`. Both reports were published on December 11, 2026. The [CUHK-Shenzhen Innovation and Entrepreneurship Office](https://mp.weixin.qq.com/s/K6Q3c1dXiDKJLRNz-A4wgw) dates the partnership to November 25, names 元序知新 (Fantelis) as the incubated company and describes the lab's technical support.
+- [Hunan Entertainment](https://mp.weixin.qq.com/s/v3PmM4aEhIihOeXKQRi5cw) describes the collaboration with the Intelligent Decision-Making Laboratory and the work on GEO service standards and evaluation. Its [original signing photograph](https://mmbiz.qpic.cn/mmbiz_png/qkDBujt3lDeGotshdS5JGc4icyBKo7ptFqpZaDjXFIlN3k2L20U3WyeVBMJMuf7AmiaZmujQ6ML3iadsDpibHBTUibqia3e8XicibqqZYGo13vyNK4s/0?wx_fmt=png&from=appmsg) is stored as `assets/media/events/hunan-entertainment-signing-2026.png` (596 × 395). The card keeps the banner above the group in view.
 
 ## Beichen Dialogues at the CUHK-Shenzhen startup incubator — reported 2026-11-23
 

@@ -17,14 +17,18 @@ subtitle:
 date_format: 2006年 1月
 
 experience:
-  - title: 联合创始人 & CEO
-    company: 超前无限科技有限公司（FrontMind）
-    company_url: ''
-    company_logo: media/icons/service/frontmind-white-bg.png
+  - title: 产业合作与应用研发负责人
+    company: 香港中文大学（深圳）智能决策实验室
+    company_url: https://cuhkidm.com/
+    company_logo: media/icons/service/idm-logo-en.svg
+    company_logo_dark: media/icons/service/idm-logo-en-light.svg
     location: 中国
-    date_start: '2026-01-01'
-    date_end: ''
-    description: |2-
+    status: 现任
+    ventures_label: 相关孵化企业：
+    ventures:
+      - 🟣 FrontMind超前智能
+      - 🟢 Fantelis元序知新
+      - 🔵 LinkRoad路链科技
 
   - title: 研讨会负责人
     company: A.I. For Anyone

@@ -2,6 +2,10 @@
 {{ $lang := site.Language.Lang }}
 {{ $events := sort site.Data.events "date" "desc" }}
 
+{{ define "event-link-arrow" }}
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg>
+{{ end }}
+
 <div class="col-12 col-lg-8">
 <div class="events-grid" aria-labelledby="events-heading">
   {{ range $events }}
@@ -34,8 +38,8 @@
     {{ if not $image }}
       {{ errorf "Missing event photo: %s" .image }}
     {{ end }}
-    <article class="event-card">
-      <a class="event-card-link" href="{{ .url }}" target="_blank" rel="noopener noreferrer" aria-labelledby="event-{{ .id }}-title" aria-describedby="event-{{ .id }}-new-tab">
+    <article class="event-card{{ if $copy.source }} event-card--sources{{ end }}">
+      <a class="event-card-link" href="{{ .url }}" target="_blank" rel="noopener noreferrer" aria-labelledby="event-{{ .id }}-title{{ if $copy.source }} event-{{ .id }}-source{{ end }}" aria-describedby="event-{{ .id }}-new-tab">
         <div class="event-photo{{ if eq .image_fit "contain" }} event-photo--contain{{ else if eq .image_fit "document-title" }} event-photo--document-title{{ end }}">
           {{ with $image }}
             {{ $small := .Resize "640x webp q82" }}
@@ -51,7 +55,9 @@
             </div>
             <h2 id="event-{{ .id }}-title">{{ $copy.title }}</h2>
             <p class="event-description">{{ $copy.description }}</p>
-            <span class="event-cta">{{ $st.Params.read_more }}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></span>
+            <span class="event-cta"{{ if $copy.source }} id="event-{{ .id }}-source"{{ end }}>
+              {{ $copy.source | default $st.Params.read_more }}{{ template "event-link-arrow" }}
+            </span>
             <span class="sr-only" id="event-{{ .id }}-new-tab">{{ $st.Params.new_tab }}</span>
           </div>
         </div>
@@ -59,7 +65,9 @@
       {{ with .related_links }}
         <div class="event-related">
           {{ range . }}
-            <a href="{{ .url }}" target="_blank" rel="noopener noreferrer" aria-describedby="event-{{ $event.id }}-new-tab">{{ index . $lang }}<span aria-hidden="true"> ↗</span></a>
+            <a href="{{ .url }}" target="_blank" rel="noopener noreferrer" aria-describedby="event-{{ $event.id }}-new-tab"{{ if $copy.source }} class="event-cta"{{ end }}>
+              {{ index . $lang }}{{ if $copy.source }}{{ template "event-link-arrow" }}{{ else }}<span aria-hidden="true"> ↗</span>{{ end }}
+            </a>
           {{ end }}
         </div>
       {{ end }}
