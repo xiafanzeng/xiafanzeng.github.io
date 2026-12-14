@@ -24,11 +24,11 @@ experience:
     company_logo_dark: media/icons/service/idm-logo-en-light.svg
     location: 中国
     status: 现任
-    ventures_label: 相关孵化企业：
+    ventures_label: 相关孵化企业 CEO：
     ventures:
-      - 🟣 FrontMind超前智能
-      - 🟢 Fantelis元序知新
-      - 🔵 LinkRoad路链科技
+      - FrontMind超前智能
+      - Fantelis元序知新
+      - LinkRoad路链科技
 
   - title: 研讨会负责人
     company: A.I. For Anyone

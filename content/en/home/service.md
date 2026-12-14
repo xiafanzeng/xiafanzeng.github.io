@@ -24,11 +24,11 @@ experience:
     company_logo_dark: media/icons/service/idm-logo-en-light.svg
     location: China
     status: Current
-    ventures_label: Incubated companies
+    ventures_label: CEO of incubated companies
     ventures:
-      - 🟣 FrontMind
-      - 🟢 Fantelis
-      - 🔵 LinkRoad
+      - FrontMind
+      - Fantelis
+      - LinkRoad
 
   - title: Workshop Lead
     company: A.I. For Anyone
