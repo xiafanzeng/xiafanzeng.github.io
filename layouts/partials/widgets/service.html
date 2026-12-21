@@ -35,7 +35,7 @@
           {{- $logo := resources.Get .company_logo -}}
           {{ if not $logo }}{{ errorf "Missing position logo: %s" .company_logo }}{{end}}
           <div class="d-flex align-content-start{{ if .ventures }} service-lab{{ end }}">
-            <div class="mr-2 mb-2">
+            <div class="mr-2 mb-2{{ if .ventures }} mb-sm-0 align-self-sm-center{{ end }}">
               {{- with .company_url}}<a href="{{.}}" target="_blank" rel="noopener">{{end -}}
               <img src="{{ $logo.RelPermalink }}" class="experience-icon-image{{ if .company_logo_dark }} service-logo-day{{ end }}" alt="{{.company | plainify}}" loading="lazy">
               {{ with .company_logo_dark }}
