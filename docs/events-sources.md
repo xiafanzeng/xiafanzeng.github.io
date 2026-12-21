@@ -1,10 +1,15 @@
 # Events source notes
 
-The homepage currently contains ten cards covering twelve displayed source links. The School of Data Science feature (supplied source 3) was removed from the homepage at the user's explicit request; its research notes and image are retained below for provenance. It uses event dates where verified; entries with `date_kind: report` use the publication date and are described as reports. English copy is an editorial translation of the verified Chinese sources and the user-supplied updates explicitly noted below. Original photos, portraits and posters are used without AI generation.
+The homepage currently contains eleven cards with twelve external source links. The School of Data Science feature (supplied source 3) was removed from the homepage at the user's explicit request; its research notes and image are retained below for provenance. It uses event dates where verified; entries with `date_kind: report` use the publication date and are described as reports. English copy is an editorial translation of the verified Chinese sources and the user-supplied updates explicitly noted below. Original photos, portraits and posters are used without AI generation.
 
 At the user's request, dates are displayed in a single readable line above the card title, alongside the category. The page no longer shows the small “报道日期 / Published” date-provenance label. `date_kind` remains in the data solely as a source-provenance record; this presentation change does not alter any date or the distinction between event dates and publication dates documented here.
 
 Sources 1, 3, 5, 6, 7, 8, 9 and the newly supplied CCTA workshop article were read in the user's authorized browser. Source 2 was retrieved from Xinhua's public article endpoint and its official PDF attachment. Source 4 was read from the original article HTML. Image contents were checked visually before selection. Photographic identity associations come from the source's captions or adjacent article text, not from face matching.
+
+## Siping delegation visit to the Intelligent Decision-Making Laboratory — 2026-12-08
+
+- Data ID `siping-corn-geo-visit-2026`. The site owner supplied the December 8 visit date, names, titles and discussion topic. The year follows the 2026 activity timeline.
+- The card displays the site owner's 4096 × 3072 group photograph from `assets/media/events/siping-corn-geo-visit-2026.jpg` with a text summary of the discussion with Yang Guohua and the lab team.
 
 ## Hunan TV Entertainment Channel and Fantelis partnership — 2026-11-25
 

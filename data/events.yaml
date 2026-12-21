@@ -1,5 +1,19 @@
 # Event dates are used unless date_kind is report.
 # Source provenance is recorded in docs/events-sources.md.
+- id: siping-corn-geo-visit-2026
+  date: '2026-12-08'
+  image: media/events/siping-corn-geo-visit-2026.jpg
+  image_position: center 72%
+  zh:
+    title: “四平玉米”品牌 GEO 专题交流
+    description: 四平市人民政府副市长邓海伟一行到访香港中文大学（深圳）智能决策实验室，与校党委副书记、校长办公室主任杨国华及实验室团队就“四平玉米”品牌的生成式引擎优化（GEO）展开交流。四平市玉米产业办公室主任寇春生（正厅级）、四平市农业农村局局长孟令伟、四平市平商联合会党委书记王玉明、四平市玉米产业办公室常务副主任刘志刚一同来访。
+    category: 代表团来访
+    image_alt: 四平市代表团与香港中文大学（深圳）智能决策实验室成员在“博文约礼”校训前合影。
+  en:
+    title: GEO for the Siping Corn Brand
+    description: Siping Vice Mayor Deng Haiwei and his delegation visited CUHK-Shenzhen’s Intelligent Decision-Making Laboratory to discuss generative engine optimization for Siping Corn with the lab team and Yang Guohua, Deputy Secretary of the University Party Committee and Director of the President’s Office. The delegation included Corn Industry Office Director Kou Chunsheng (director-general rank), Agriculture and Rural Affairs Bureau Director Meng Lingwei, Siping Merchants Federation Party Secretary Wang Yuming, and Corn Industry Office Executive Deputy Director Liu Zhigang.
+    category: Delegation Visit
+    image_alt: The Siping delegation and members of CUHK-Shenzhen’s Intelligent Decision-Making Laboratory pose in front of the university motto.
 - id: hunan-entertainment-signing-2026
   date: '2026-11-25'
   url: https://mp.weixin.qq.com/s/v3PmM4aEhIihOeXKQRi5cw

@@ -39,7 +39,9 @@
       {{ errorf "Missing event photo: %s" .image }}
     {{ end }}
     <article class="event-card{{ if $copy.source }} event-card--sources{{ end }}">
+      {{ if .url }}
       <a class="event-card-link" href="{{ .url }}" target="_blank" rel="noopener noreferrer" aria-labelledby="event-{{ .id }}-title{{ if $copy.source }} event-{{ .id }}-source{{ end }}" aria-describedby="event-{{ .id }}-new-tab">
+      {{ end }}
         <div class="event-photo{{ if eq .image_fit "contain" }} event-photo--contain{{ else if eq .image_fit "document-title" }} event-photo--document-title{{ end }}">
           {{ with $image }}
             {{ $small := .Resize "640x webp q82" }}
@@ -55,13 +57,15 @@
             </div>
             <h2 id="event-{{ .id }}-title">{{ $copy.title }}</h2>
             <p class="event-description">{{ $copy.description }}</p>
-            <span class="event-cta"{{ if $copy.source }} id="event-{{ .id }}-source"{{ end }}>
-              {{ $copy.source | default $st.Params.read_more }}{{ template "event-link-arrow" }}
-            </span>
-            <span class="sr-only" id="event-{{ .id }}-new-tab">{{ $st.Params.new_tab }}</span>
+            {{ if .url }}
+              <span class="event-cta"{{ if $copy.source }} id="event-{{ .id }}-source"{{ end }}>
+                {{ $copy.source | default $st.Params.read_more }}{{ template "event-link-arrow" }}
+              </span>
+              <span class="sr-only" id="event-{{ .id }}-new-tab">{{ $st.Params.new_tab }}</span>
+            {{ end }}
           </div>
         </div>
-      </a>
+      {{ if .url }}</a>{{ end }}
       {{ with .related_links }}
         <div class="event-related">
           {{ range . }}

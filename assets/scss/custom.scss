@@ -240,7 +240,7 @@ button:focus-visible,
   box-shadow: 0 2px 6px rgba(42, 18, 56, 0.025);
   transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
-.event-card:hover {
+.event-card:has(.event-card-link):hover {
   border-color: var(--event-accent);
   box-shadow: 0 8px 24px rgba(42, 18, 56, 0.07);
 }
@@ -347,6 +347,9 @@ button:focus-visible,
   color: var(--event-muted);
   font-size: 0.78rem;
   line-height: 1.8;
+}
+.event-description:last-child {
+  margin-bottom: 0;
 }
 .event-cta {
   display: flex;
