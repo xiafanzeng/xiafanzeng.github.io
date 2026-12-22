@@ -1,6 +1,6 @@
 # Events source notes
 
-The homepage currently contains eleven cards with twelve external source links. The School of Data Science feature (supplied source 3) was removed from the homepage at the user's explicit request; its research notes and image are retained below for provenance. It uses event dates where verified; entries with `date_kind: report` use the publication date and are described as reports. English copy is an editorial translation of the verified Chinese sources and the user-supplied updates explicitly noted below. Original photos, portraits and posters are used without AI generation.
+The homepage currently contains ten cards with eleven external source links. The School of Data Science feature (supplied source 3) was removed from the homepage at the user's explicit request; its research notes and image are retained below for provenance. It uses event dates where verified; entries with `date_kind: report` use the publication date and are described as reports. English copy is an editorial translation of the verified Chinese sources and the user-supplied updates explicitly noted below. Original photos, portraits and posters are used without AI generation.
 
 At the user's request, dates are displayed in a single readable line above the card title, alongside the category. The page no longer shows the small “报道日期 / Published” date-provenance label. `date_kind` remains in the data solely as a source-provenance record; this presentation change does not alter any date or the distinction between event dates and publication dates documented here.
 
@@ -77,7 +77,7 @@ Sources 1, 3, 5, 6, 7, 8, 9 and the newly supplied CCTA workshop article were re
 - Companion source 5: [【活动预告】走进香港中文大学（深圳）携手阿里悟空和深圳市人工智能产业协会共探AI增长与AI产业化机遇](https://mp.weixin.qq.com/s?__biz=MzkzNzE3NzIyNA==&mid=2247713289&idx=2&sn=6a1e3e27517d381d6414c971c86efc40), published **2026-06-30**. This URL is preserved as the card's `related_links` announcement.
 - The [announcement poster](https://mmbiz.qpic.cn/sz_mmbiz_jpg/cEKDZFbQX5bk7FVGGepVmGIenaEicuR046HK1Caudd9Z0OXHuafN3BibQpdN2ushibb1HqEHzc2LRBR7kPRlKcROMBtUkwGhmiaz9KeH1Yn7AE0/640?wx_fmt=jpeg&from=appmsg) explicitly states **2026年7月8日（周三）14:00**, location **香港中文大学（深圳）数据科学学院**, and 夏钒曾's topic **AI赋能企业品牌建设与增长转化**. The schedule assigns 夏博士分享 to 15:30–16:30. These details establish that sources 4 and 5 describe the same event. The card retains invitation wording for the specific talk.
 
-## AI and Web3.0 at Wandong International Talent House — 2026-01-15
+## AI and Web3.0 at Wandong International Talent House — 2026-01-15 (removed from the homepage)
 
 - Data ID: `wandong-ai-web3-trade-2026`; supplied source 6.
 - Original report: [当AI遇见鸿蒙：湾东国际人才之家首秀，打造创意生态新引擎](https://mp.weixin.qq.com/s?__biz=MzI2ODE5MzgzMQ==&mid=2650621549&idx=3&sn=815acc58d4e4195bb6ea51c70afd77c6).
